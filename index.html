@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>1Africa Radio TV | Staff Members</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+    background: #080808;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 55px;
+    padding: 55px 20px;
+    background: #080808;
+    overflow-x: hidden;
+    color: #fff;
+    isolation: isolate;
+    position: relative;
+}
+
+/* SUBTLE REPEATED LOGO BACKGROUND */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.72),
+            rgba(0,0,0,0.72)
+        ),
+        url('images (51).jpeg');
+    background-size: auto, 140px;
+    background-position: top left, top left;
+    background-repeat: repeat, repeat;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* PAGE HEADING */
+h1 {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #d6b66b;
+    margin: 0 0 10px;
+    text-shadow: none;
+    position: relative;
+    z-index: 1;
+}
+
+/* STAFF PROFILE */
+.staff-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    z-index: 1;
+}
+
+/* PREMIUM GOLD PHOTO BORDER */
+.photo-container {
+    position: relative;
+    width: 185px;
+    height: 185px;
+    border-radius: 50%;
+    padding: 4px;
+    background: #b89a53;
+    border: 1px solid #d6b66b;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.7);
+    overflow: hidden;
+}
+
+/* SUBTLE PHOTO SHINE */
+.photo-container::after {
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: -100%;
+    width: 45%;
+    height: 300%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.22),
+        transparent
+    );
+    transform: rotate(35deg);
+    animation: shine 7s infinite;
+    pointer-events: none;
+}
+
+@keyframes shine {
+    0%, 65% {
+        left: -100%;
+    }
+    100% {
+        left: 150%;
+    }
+}
+
+/* STAFF PHOTOGRAPHS */
+.photo-container img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: contain;
+    background: #111;
+    border: 2px solid #080808;
+    display: block;
+}
+
+/* STAFF NAMES */
+.staff-member h2 {
+    font-size: 24px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 17px 0 9px;
+    color: #ffffff;
+    text-shadow: none;
+}
+
+/* POSITION LABELS */
+.role {
+    display: inline-block;
+    padding: 8px 19px;
+    border-radius: 3px;
+    background: rgba(15,15,15,0.95);
+    border: 1px solid #8d7138;
+    color: #d6b66b;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.8px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    body {
+        padding: 38px 15px;
+        gap: 45px;
+    }
+
+    h1 {
+        font-size: 26px;
+        letter-spacing: 2px;
+    }
+
+    .photo-container {
+        width: 165px;
+        height: 165px;
+    }
+
+    .staff-member h2 {
+        font-size: 20px;
+    }
+
+    .role {
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>1AFRICA RADIO TV STAFF MEMBERS</h1>
+
+<!-- MANAGEMENT -->
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0042.jpg" alt="Kagiso Rakosa">
+    </div>
+    <h2>Kagiso Rakosa</h2>
+    <span class="role">Managing Director</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0025.jpg" alt="Mbali Ntuli">
+    </div>
+    <h2>Mbali Ntuli</h2>
+    <span class="role">Station Manager</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0034.jpg" alt="Nhlakanipho Vilakazi">
+    </div>
+    <h2>Nhlakanipho Vilakazi</h2>
+    <span class="role">Production Manager</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0026.jpg" alt="Ntombifuthi Mtembu">
+    </div>
+    <h2>Ntombifuthi Mtembu</h2>
+    <span class="role">Head of News</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0021.jpg" alt="Regaugetswe Makgoba">
+    </div>
+    <h2>Regaugetswe Makgoba</h2>
+    <span class="role">Assistant Station Manager</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/d0gRc9B3/IMG-20250824-WA0069.jpg" alt="Stufuza">
+    </div>
+    <h2>Stufuza</h2>
+    <span class="role">Content Creator</span>
+</div>
+
+<!-- RADIO PRESENTERS -->
+
+  <div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261127-WA0035.jpg" alt="Tshegofatsto Vilakazi">
+    </div>
+    <h2>Tshegofatsto Vilakazi</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/hjgjmz4M/IMG-20250824-WA0065.jpg" alt="Jabulisile Shongwe">
+    </div>
+    <h2>Jabulisile Shongwe</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0001.jpg" alt="Lehlonolo Montsiwa (Cave)">
+    </div>
+    <h2>Lehlonolo Montsiwa (Cave)</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/bwDHCMxW/IMG-20250824-WA0052.jpg" alt="Khethiwe Kate Mnguni">
+    </div>
+    <h2>Khethiwe Kate Mnguni</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/G2QkT1R8/IMG-20250824-WA0051.jpg" alt="Xolile Ndzimandze">
+    </div>
+    <h2>Xolile Ndzimandze</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/6pkTnFGd/IMG-20260308-WA0023.jpg" alt="Bobotikal">
+    </div>
+    <h2>Bobotikal</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/8PbqhvfV/IMG-20260308-WA0024.jpg" alt="Cebile Sithole">
+    </div>
+    <h2>Cebile Sithole</h2>
+    <span class="role">Marketing</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/RVnWhMW1/IMG-20260308-WA0027.jpg" alt="Nqobile Mabizela">
+    </div>
+    <h2>Nqobile Mabizela</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/XYbYsGQF/IMG-20260123-WA0000.jpg" alt="Lebogang Magotsi">
+    </div>
+    <h2>Lebogang Magotsi</h2>
+    <span class="role">Radio Presenter and News Anchor</span>
+</div>
+
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0008.jpg" alt="Yvonne Veronica Maseko">
+    </div>
+    <h2>Yvonne Veronica Maseko</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0009.jpg" alt="Noluvuyo Madiba">
+    </div>
+    <h2>Noluvuyo Madiba</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0011.jpg" alt="MS Labani Mgimeti">
+    </div>
+    <h2>MS Labani Mgimeti</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0023.jpg" alt="Nomthandazo Nom T">
+    </div>
+    <h2>Nomthandazo (Nom 'T)</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0014.jpg" alt="Minister Nompumelelo">
+    </div>
+    <h2>Minister Nompumelelo</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0015.jpg" alt="Minister Pontsho Sama">
+    </div>
+    <h2>Minister Pontsho Sama</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0016.jpg" alt="Pastor Refiloe Mongana">
+    </div>
+    <h2>Pastor Refiloe Mongana</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0023.jpg" alt="Lebohang Thobatsi">
+    </div>
+    <h2>Lebohang Thobatsi</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0024.jpg" alt="Phumlani Khoza">
+    </div>
+    <h2>Phumlani Khoza</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0025.jpg" alt="Phumzwa Mathe">
+    </div>
+    <h2>Phumzwa Mathe</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0026.jpg" alt="Ikageng Nyedimane">
+    </div>
+    <h2>IKAGENG NYEDIMANE</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0039.jpg" alt="Koketso Sannah Nthau">
+    </div>
+    <h2>KOKETSO SANNAH NTHAU</h2>
+    <span class="role">Ambassador</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0034.jpg" alt="Ambassador Ntimbwe Mpamba">
+    </div>
+    <h2>Ambassador Ntimbwe Mpamba</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20260813-WA0035.jpg" alt="Hlahla Nyingwa">
+    </div>
+    <h2>Hlahla Nyingwa</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/HxcmtnBQ/IMG-20250824-WA0017.jpg" alt="Kevin Lebogang Kgopane">
+    </div>
+    <h2>Kevin Lebogang Kgopane</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/FHKFpRhF/IMG-20250824-WA0022.jpg" alt="Panaché Magwaza">
+    </div>
+    <h2>Panaché Magwaza</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/tCwvSvj1/IMG-20250825-WA0026.jpg" alt="Luthando Mfakadolo">
+    </div>
+    <h2>Luthando Mfakadolo</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/HxJ18c0R/IMG-20250824-WA0014.jpg" alt="Bishop Zweli Motloung">
+    </div>
+    <h2>Bishop Zweli Motloung</h2>
+    <span class="role">Bishop</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0041.jpg" alt="Nhlanhla Ndlovu">
+    </div>
+    <h2>Nhlanhla Ndlovu</h2>
+    <span class="role">Production Manager</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="https://i.postimg.cc/3xpkRBzQ/IMG-20260121-WA0057.jpg" alt="Adila Perumal">
+    </div>
+    <h2>Adila Perumal</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<!-- NEW RADIO PRESENTERS -->
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0004.jpg" alt="Katleho Gift Moloi">
+    </div>
+    <h2>Katleho Gift Moloi</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0018.jpg" alt="Lindiwe Rassie">
+    </div>
+    <h2>Lindiwe Rassie</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0017.jpg" alt="Sefiso Sithole">
+    </div>
+    <h2>Sefiso Sithole</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0016.jpg" alt="Moses Mafuleka">
+    </div>
+    <h2>Moses Mafuleka</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0015.jpg" alt="Sifiso Mgiba">
+    </div>
+    <h2>Sifiso Mgiba</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0014.jpg" alt="Mahlambi Bhekiwe">
+    </div>
+    <h2>Mahlambi Bhekiwe</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0013.jpg" alt="Neliwe Mashego">
+    </div>
+    <h2>Neliwe Mashego</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0012.jpg" alt="Hlalosang Ramakhula">
+    </div>
+    <h2>Hlalosang Ramakhula</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0011.jpg" alt="Baby Mohlala">
+    </div>
+    <h2>Baby Mohlala</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0010.jpg" alt="Phologo Lebethoa">
+    </div>
+    <h2>Phologo Lebethoa</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0009.jpg" alt="Ntombizodwa Mthethiwe">
+    </div>
+    <h2>Ntombizodwa Mthethiwe</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0008.jpg" alt="Goeitsemang">
+    </div>
+    <h2>Goeitsemang</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0007.jpg" alt="Bafana">
+    </div>
+    <h2>Bafana</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0006.jpg" alt="Sibongile">
+    </div>
+    <h2>Sibongile</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0005.jpg" alt="Thutho Oliphant">
+    </div>
+    <h2>Thutho Oliphant</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0027.jpg" alt="Minkateko Baloyi">
+    </div>
+    <h2>Minkateko Baloyi</h2>
+    <span class="role">Radio Presenter</span>
+</div>
+
+<!-- ADDITIONAL MANAGEMENT AND SUPPORT STAFF -->
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0020.jpg" alt="Katlego Goodwill Moabi">
+    </div>
+    <h2>Katlego Goodwill Moabi</h2>
+    <span class="role">Operational Manager</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0040.jpg" alt="Philiphine Morakane Moremi">
+    </div>
+    <h2>Philiphine Morakane Moremi</h2>
+    <span class="role">Company Coordinator</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0035.jpg" alt="Kamogelo Othlomilwe">
+    </div>
+    <h2>Kamogelo Othlomilwe</h2>
+    <span class="role">Assistant Social Media Manager</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0028.jpg" alt="Nokuthula Buthelezi">
+    </div>
+    <h2>Nokuthula Buthelezi</h2>
+    <span class="role">Management Support</span>
+</div>
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0022.jpg" alt="Siyabonga Malinga">
+    </div>
+    <h2>Siyabonga Malinga</h2>
+    <span class="role">Social Media Manager</span>
+</div>
+
+<!-- BLESSING KWASHIE MUST ALWAYS BE LAST -->
+
+<div class="staff-member">
+    <div class="photo-container">
+        <img src="IMG-20261126-WA0037.jpg" alt="Blessing Kwashie">
+    </div>
+    <h2>Blessing Kwashie</h2>
+    <span class="role">Head of Security</span>
+</div>
+
+</body>
+</html>
